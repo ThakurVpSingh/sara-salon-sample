@@ -1,0 +1,24 @@
+{
+  "name": "Sara Luxury Salon — Gurugram",
+  "short_name": "Sara Salon",
+  "description": "Premium hair, beauty, makeup & skincare services at Sara Luxury Salon, Gurugram.",
+  "start_url": "/sara-v4-work.html",
+  "display": "standalone",
+  "background_color": "#181716",
+  "theme_color": "#181716",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
